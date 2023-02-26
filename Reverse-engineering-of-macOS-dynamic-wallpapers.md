@@ -6,7 +6,7 @@ macOS Mojave (10.14) introduced dynamic wallpapers.
 2. choosing the wallpaper depending on the time of the day;
 3. choosing the wallpaper depending on the sun position.
 
-The file used here for example is the updated _Catalina.heic_ ().
+The file used here for example is the updated _Catalina.heic_.
 Passing the file in [exiftool](https://exiftool.org) (`exiftool -k -G Catalina.heic`) gives us:
 ```
 [ExifTool]      ExifTool Version Number         : 12.47
@@ -27,6 +27,7 @@ Passing the file in [exiftool](https://exiftool.org) (`exiftool -k -G Catalina.h
 ```
 
 It is a square image (6016x6016).
+The Meta Image Size metadata seems to show 8 frames (one main "6016x6016", seven additional "0 2827 6016 6016").
 
 ## File format
 
