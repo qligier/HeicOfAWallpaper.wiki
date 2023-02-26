@@ -26,6 +26,8 @@ Passing the file in [exiftool](https://exiftool.org) (`exiftool -k -G Catalina.h
 [Composite]     Megapixels                      : 36.2
 ```
 
+It is a square image (6016x6016).
+
 ## File format
 
 Dynamic wallpapers are only [heif](https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format) files (with the `.heic` extension).
