@@ -70,7 +70,7 @@ That gives us:
 ## 2023-01-01
 
 00:00:00: Image 1<br>
-xx:xx:xx: 1 → 2<br>
+04:44:34: 1 → 2<br>
 xx:xx:xx: 2 → 3<br>
 xx:xx:xx: 3 → 4<br>
 xx:xx:xx: 4 → 5<br>
