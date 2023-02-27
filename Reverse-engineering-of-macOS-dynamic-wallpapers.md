@@ -1,4 +1,4 @@
-macOS Mojave (10.14) introduced dynamic wallpapers.
+
 
 ## Different dynamics
 
@@ -54,148 +54,100 @@ Converting the binary property list to xml gives the following:
 		<key>l</key>
 		<integer>0</integer>
 		<key>d</key>
-		<integer>15</integer>
+		<integer>1</integer>
 	</dict>
 	<key>si</key>
 	<array>
 		<dict>
 			<key>a</key>
-			<real>-0.3427528387535028</real>
+			<real>0.0</real>
 			<key>z</key>
-			<real>270.9334057827345</real>
+			<real>270.0</real>
 			<key>i</key>
 			<integer>0</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>-10.239758644725045</real>
+			<real>-25.0</real>
 			<key>z</key>
-			<real>81.77588714480999</real>
+			<real>70.0</real>
 			<key>i</key>
 			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>-4.247734408075456</real>
+			<real>-9.0</real>
 			<key>z</key>
-			<real>86.33545030477751</real>
+			<real>80.0</real>
 			<key>i</key>
 			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>1.3890866331008431</real>
+			<real>0.0</real>
 			<key>z</key>
-			<real>90.81267037496195</real>
+			<real>90.0</real>
 			<key>i</key>
 			<integer>3</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>7.167168970526129</real>
+			<real>10.0</real>
 			<key>z</key>
-			<real>95.30740958876589</real>
+			<real>100.0</real>
 			<key>i</key>
 			<integer>4</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>13.08619419164163</real>
+			<real>25.0</real>
 			<key>z</key>
-			<real>99.92062963268938</real>
+			<real>110.0</real>
 			<key>i</key>
 			<integer>5</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>40.41563946490428</real>
+			<real>25.0</real>
 			<key>z</key>
-			<real>129.18652208191958</real>
+			<real>250.0</real>
+			<key>i</key>
+			<integer>5</integer>
+		</dict>
+		<dict>
+			<key>a</key>
+			<real>10.0</real>
+			<key>z</key>
+			<real>260.0</real>
 			<key>i</key>
 			<integer>6</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>53.43347266172774</real>
+			<real>-9.0</real>
 			<key>z</key>
-			<real>182.2330942549791</real>
+			<real>280.0</real>
 			<key>i</key>
 			<integer>7</integer>
 		</dict>
 		<dict>
 			<key>a</key>
-			<real>38.793128200638634</real>
+			<real>-25.0</real>
 			<key>z</key>
-			<real>233.5515919580959</real>
+			<real>290.0</real>
 			<key>i</key>
-			<integer>8</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>11.089423171265878</real>
-			<key>z</key>
-			<real>261.87159046576664</real>
-			<key>i</key>
-			<integer>9</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>5.1845753236736245</real>
-			<key>z</key>
-			<real>266.4432737071051</real>
-			<key>i</key>
-			<integer>10</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>-6.248309374122789</real>
-			<key>z</key>
-			<real>275.44204536695247</real>
-			<key>i</key>
-			<integer>11</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>-12.20770735214888</real>
-			<key>z</key>
-			<real>280.07031589401174</real>
-			<key>i</key>
-			<integer>12</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>-39.48933951993012</real>
-			<key>z</key>
-			<real>309.41857318745144</real>
-			<key>i</key>
-			<integer>13</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>-52.75318137879935</real>
-			<key>z</key>
-			<real>2.1750965538675473</real>
-			<key>i</key>
-			<integer>14</integer>
-		</dict>
-		<dict>
-			<key>a</key>
-			<real>-38.04743388682423</real>
-			<key>z</key>
-			<real>53.50908581251309</real>
-			<key>i</key>
-			<integer>15</integer>
+			<integer>1</integer>
 		</dict>
 	</array>
 </dict>
 </plist>
 ```
 
-The _si_ array contains 16 dictionaries, one for each frame.
+The _si_ array contains 10 dictionaries, more than there are images in the file.
 In those:
-* _i_ is the frame index;
-* _a_
-* _z_
+* _i_ is the image index (images 1 and 5 are used twice each);
+* _a_ is the sun altitude;
+* _z_ is the sun azimuth.
 
 ## Sources
 
