@@ -24,7 +24,7 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 07:21:59: 4 → 5<br>
 17:00:47: 5 → 6<br>
 17:51:47: 6 → 0<br>
-17:32:33: 0 → 7<br>
+18:32:33: 0 → 7<br>
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
 
@@ -54,7 +54,7 @@ We calculate the azimuth and elevation values for Geneva, with [SunEarthTools](h
 | 07:21:59 | 101.9°  | -0.3°     | 102.1171°     | 0.4006°         |
 | 17:00:47 | 244.49° | 11.83°    | 244.6863°     | 11.7453°        |
 | 17:51:47 | 254.14° | 3.59°     | 254.3252°     | 3.6260°         |
-| 18:32:33? |261.56° | -3.34°    | 261.6968°     | -2.7285°        |
+| 18:32:33 |261.56° | -3.34°     | 261.6968°     | -2.7285°        |
 | 19:23:05 | 270.53° | -11.95°   | 270.7627°     | -11.4375        |
 
 The values are not equal, but close enough.
