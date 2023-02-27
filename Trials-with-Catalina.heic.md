@@ -2,18 +2,18 @@ Trials with `Catalina.heic` on macOS Catalina (10.15.7). The light theme is acti
 
 Tips: when changing the time, the wallpaper is not always updated, or the image choice is inconsistent. To force an update, the wallpaper should be reapplied in "_Desktop & Screen Saver_" or `killall Dock`.
 
-| Frame | Azimuth | Altitude |
-|-------|---------|----------|
-| 0     | 270°    | 0°       |
-| 1     | 70°     | -25°     |
-| 2     | 80°     | -9°      |
-| 3     | 90°     | 0        |
-| 4     | 100°    | 10°      |
-| 5     | 110°    | 25°      |
-| 5     | 250°    | 25°      |
-| 6     | 260°    | 10°      |
-| 7     | 280°    | -9°      |
-| 1     | 290°    | -25°     |
+| Frame | Azimuth | Elevation |
+|-------|---------|-----------|
+| 0     | 270°    | 0°        |
+| 1     | 70°     | -25°      |
+| 2     | 80°     | -9°       |
+| 3     | 90°     | 0         |
+| 4     | 100°    | 10°       |
+| 5     | 110°    | 25°       |
+| 5     | 250°    | 25°       |
+| 6     | 260°    | 10°       |
+| 7     | 280°    | -9°       |
+| 1     | 290°    | -25°      |
 
 ## 2023-02-27
 
@@ -28,7 +28,7 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
 
-We calculate the azimuth and altitude values for Zürich (the timezone set):
+We calculate the azimuth and elevation values for Zürich (the timezone set):
 | Time     | Azimuth | Elevation |
 |----------|---------|-----------|
 | 4:59:39  | 77.01°  | -22.98°   |
