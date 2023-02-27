@@ -27,3 +27,5 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 17:32:33: 0 → 7<br>
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
+
+We calculate the azimuth and altitude values for Zürich (the timezone set):
