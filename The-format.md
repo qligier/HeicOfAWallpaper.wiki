@@ -3,7 +3,7 @@
 
 ### Solar
 
-The dynamic wallpaper information is stored in the "Solar" (or "apple_desktop:solar") XMP metadata.
+The dynamic wallpaper information is stored in the "apple_desktop:solar" (`xmlns:apple_desktop="http://ns.apple.com/namespace/1.0/"`) XMP metadata.
 
 * **ap**: _dict_. Basic information
   * **d**: _int_.
