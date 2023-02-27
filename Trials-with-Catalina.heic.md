@@ -40,5 +40,5 @@ We calculate the azimuth and elevation values for Geneva:
 | Time     | Azimuth | Elevation | Azimuth Apple | Elevation Apple |
 |----------|---------|-----------|---------------|-----------------|
 | 4:59:39  | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
-| 5:50:13  |         |           | 85.6208°      | -15.1615°       |
+| 5:50:13  | 85.35°  | -16.15°   | 85.6208°      | -15.1615°       |
 
