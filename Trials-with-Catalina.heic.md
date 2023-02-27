@@ -37,7 +37,7 @@ With `otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework/Dynami
 
 
 We calculate the azimuth and elevation values for Geneva:
-| Time     | Azimuth | Elevation |
-|----------|---------|-----------|
-| 4:59:39  | 75.79°  | -24.69°   |
+| Time     | Azimuth | Elevation | Azimuth Apple | Elevation Apple |
+|----------|---------|-----------|---------------|-----------------|
+| 4:59:39  | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
 
