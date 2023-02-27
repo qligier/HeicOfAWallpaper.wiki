@@ -1,7 +1,6 @@
 Trials with `Catalina.heic` on macOS Catalina (10.15.7). The light theme is activated, the timezone is Zürich/Switzerland.
 
-Tips: when changing the time, the wallpaper is not always updated, or the image choice is inconsistent. To force an update, the wallpaper should be reapplied in "_Desktop & Screen Saver_".
-`sudo date -u mmddHHMMyy && osascript -e 'tell application "Finder" to set desktop picture to POSIX file "/System/Library/Desktop Pictures/Catalina.heic"' && killall Dock`
+Tips: when changing the time, the wallpaper is not always updated, or the image choice is inconsistent. To force an update, the wallpaper should be reapplied in "_Desktop & Screen Saver_" or `killall Dock`.
 
 ## 2023-02-27
 
