@@ -36,22 +36,8 @@ If we add 3578.999207 seconds to 4:00:00.395562, we get 4:59:39.394769, the time
 With `otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework/DynamicDesktop`, we can see it uses the GeoService:
 
 
-We calculate the azimuth and elevation values for Zürich (the timezone set):
+We calculate the azimuth and elevation values for Geneva:
 | Time     | Azimuth | Elevation |
 |----------|---------|-----------|
-| 4:59:39  | 77.01°  | -22.98°   |
-| 5:50:13  | 86.81°  | -14.43°   |
-| 6:30:59  | 94.34°  | -7.48°    |
-| 7:21:59  | 103.66° | 1.04°     |
-| 17:00:47 | 246.17° | 9.84°     |
-| 17:51:47 | 255.86° | 1.69°     |
-| 18:32:33 | 263.2°  | -4.95°    |
-| 19:23:05 | 272.56° | -13.56°   |
+| 4:59:39  | 75.79°  | -24.69°   |
 
-
-twilight | Sunrise | Sunset | Azimuth Sunrise | Azimuth Sunset
--- | -- | -- | -- | --
-twilight -0.833° | 07:10:38 | 18:07:19 | 101.57° | 258.69°
-Civil twilight -6° | 06:39:45 | 18:38:11 | 95.93° | 264.33°
-Nautical twilight -12° | 06:04:18 | 19:13:43 | 89.46° | 270.84°
-Astronomical twilight -18° | 05:28:48 | 19:49:18 | 82.82° | 277.52°
