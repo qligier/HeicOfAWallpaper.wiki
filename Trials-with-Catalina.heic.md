@@ -31,7 +31,7 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 When setting the time to 04:00:00, an interesting message appears in the console:
 ![Screenshot 2023-02-27 at 04 00 16 (Custom)](https://user-images.githubusercontent.com/3299399/221632579-26a26c1f-7389-4b94-9560-073d983c0d3b.png)
 
-If we add 3578.999207 seconds to 4:00:00.395562, we get 4:59:39.394769, the time at which it changes for the first time.
+If we add 3578.999207 seconds to 04:00:00.395562, we get 04:59:39.394769, the time at which it changes for the first time.
 `DynamickDestop` (in `Dock`) is responsible for changing the wallpaper, that explains why `killall Dock` is effective.
 
 With `otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework/DynamicDesktop`, we can see it uses the GeoService:
