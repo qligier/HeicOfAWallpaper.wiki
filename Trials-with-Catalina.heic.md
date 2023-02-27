@@ -37,5 +37,13 @@ We calculate the azimuth and altitude values for Zürich (the timezone set):
 | 7:21:59  | 103.66° | 1.04°     |
 | 17:00:47 | 246.17° | 9.84°     |
 | 17:51:47 | 255.86° | 1.69°     |
-| 17:32:33 | 252.31° | 4.78°     |
+| 18:32:33 | 263.2°  | -4.95°    |
 | 19:23:05 | 272.56° | -13.56°   |
+
+
+twilight | Sunrise | Sunset | Azimuth Sunrise | Azimuth Sunset
+-- | -- | -- | -- | --
+twilight -0.833° | 07:10:38 | 18:07:19 | 101.57° | 258.69°
+Civil twilight -6° | 06:39:45 | 18:38:11 | 95.93° | 264.33°
+Nautical twilight -12° | 06:04:18 | 19:13:43 | 89.46° | 270.84°
+Astronomical twilight -18° | 05:28:48 | 19:49:18 | 82.82° | 277.52°
