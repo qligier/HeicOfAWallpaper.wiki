@@ -36,7 +36,7 @@ If we add 3578.999207 seconds to 4:00:00.395562, we get 4:59:39.394769, the time
 With `otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework/DynamicDesktop`, we can see it uses the GeoService:
 
 
-We calculate the azimuth and elevation values for Geneva:
+We calculate the azimuth and elevation values for Geneva, with [SunEarthTools](https://www.sunearthtools.com/dp/tools/pos_sun.php?lang=en) and [this script](https://gist.github.com/leptos-null/c88e8c3c0f9f6860c7500826031c8551#file-solar-m) for Apple values:
 | Time     | Azimuth | Elevation | Azimuth Apple | Elevation Apple |
 |----------|---------|-----------|---------------|-----------------|
 | 4:59:39  | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
