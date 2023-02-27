@@ -10,8 +10,8 @@ The dynamic wallpaper information is stored in the "Solar" (or "apple_desktop:so
   * **l**: _int_.
 * **si**: _array of dict_. The solar-based dynamic
   * **i**: _int_. The index of the image to use. You can use multiple times the same image and store it once.
-  * **a**: _float_.
-  * **z**: _float_.
+  * **a**: _float_. The elevation of the sun at the time and place the image is (supposedly) taken.
+  * **z**: _float_. The azimuth of the sun at the time and place the image is (supposedly) taken.
 
 ### Time
 
