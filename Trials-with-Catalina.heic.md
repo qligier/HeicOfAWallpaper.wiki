@@ -71,11 +71,11 @@ That gives us:
 
 00:00:00: Image 1<br>
 04:44:34: 1 → 2<br>
-xx:xx:xx: 2 → 3<br>
-xx:xx:xx: 3 → 4<br>
-xx:xx:xx: 4 → 5<br>
-xx:xx:xx: 5 → 6<br>
-xx:xx:xx: 6 → 0<br>
-xx:xx:xx: 0 → 7<br>
-xx:xx:xx: 7 → 1<br>
+05:39:09: 2 → 3<br>
+06:22:59: 3 → 4<br>
+07:18:01: 4 → 5<br>
+17:28:15: 5 → 6<br>
+18:24:59: 6 → 0<br>
+18:46:06: 0 → 7<br>
+19:19:32: 7 → 1<br>
 23:59:59: Image 1<br>
