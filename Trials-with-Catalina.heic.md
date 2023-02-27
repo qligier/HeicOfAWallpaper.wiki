@@ -24,9 +24,11 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 07:21:59: 4 → 5<br>
 17:00:47: 5 → 6<br>
 17:51:47: 6 → 0<br>
-17:32:33?: 0 → 7<br>
+17:32:33: 0 → 7<br>
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
+
+Note the duration between times, 3034 sec, 2446 sec, 3060 sec, 34728 sec, 3060 sec, 2446 sec, 3032 sec. Very timely.
 
 When setting the time to 04:00:00, an interesting message appears in the console:
 ![Screenshot 2023-02-27 at 04 00 16 (Custom)](https://user-images.githubusercontent.com/3299399/221632579-26a26c1f-7389-4b94-9560-073d983c0d3b.png)
