@@ -49,4 +49,6 @@ We calculate the azimuth and elevation values for Geneva, with [SunEarthTools](h
 | 04:59:39 | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
 | 05:50:13 | 85.35°  | -16.15°   | 85.6208°      | -15.1615°       |
 
+The values are not equal, but close enough.
+
 Apple says the sunrise is at 07:18:49 and the sunset at 18:18:15 for that day at that location.
