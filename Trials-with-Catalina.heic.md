@@ -17,11 +17,11 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 
 ## 2023-02-27
 
-0:00:00: Image 1<br>
-4:59:39: 1 → 2<br>
-5:50:13: 2 → 3<br>
-6:30:59: 3 → 4<br>
-7:21:59: 4 → 5<br>
+00:00:00: Image 1<br>
+04:59:39: 1 → 2<br>
+05:50:13: 2 → 3<br>
+06:30:59: 3 → 4<br>
+07:21:59: 4 → 5<br>
 17:00:47: 5 → 6<br>
 17:51:47: 6 → 0<br>
 17:32:33: 0 → 7<br>
@@ -46,7 +46,7 @@ qlig@mac ~ % otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework
 We calculate the azimuth and elevation values for Geneva, with [SunEarthTools](https://www.sunearthtools.com/dp/tools/pos_sun.php?lang=en) and [this script](https://gist.github.com/leptos-null/c88e8c3c0f9f6860c7500826031c8551#file-solar-m) for Apple values:
 | Time     | Azimuth | Elevation | Azimuth Apple | Elevation Apple |
 |----------|---------|-----------|---------------|-----------------|
-| 4:59:39  | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
-| 5:50:13  | 85.35°  | -16.15°   | 85.6208°      | -15.1615°       |
+| 04:59:39 | 75.79°  | -24.69°   | 75.9726°      | -23.8020°       |
+| 05:50:13 | 85.35°  | -16.15°   | 85.6208°      | -15.1615°       |
 
-Apple says the sunrise is at 7:18:49 and the sunset at 18:18:15 for that day at that location.
+Apple says the sunrise is at 07:18:49 and the sunset at 18:18:15 for that day at that location.
