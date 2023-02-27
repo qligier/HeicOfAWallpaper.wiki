@@ -29,7 +29,7 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 23:59:59: Image 1<br>
 
 We calculate the azimuth and altitude values for Zürich (the timezone set):
-| Frame    | Azimuth | Elevation |
+| Time     | Azimuth | Elevation |
 |----------|---------|-----------|
 | 4:59:39  | 77.01°  | -22.98°   |
 | 5:50:13  | 86.81°  | -14.43°   |
