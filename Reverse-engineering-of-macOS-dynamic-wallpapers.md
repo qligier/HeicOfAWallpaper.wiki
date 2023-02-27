@@ -146,7 +146,7 @@ Converting the binary property list to xml gives the following:
 The _si_ array contains 10 dictionaries, more than there are images in the file.
 In those:
 * _i_ is the image index (images 1 and 5 are used twice each);
-* _a_ is the sun altitude;
+* _a_ is the sun elevation;
 * _z_ is the sun azimuth.
 
 ## Sources
