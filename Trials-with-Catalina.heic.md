@@ -1,4 +1,4 @@
-Trials with `Catalina.heic` on macOS Catalina (10.15.7). The light theme is activated, the timezone is Zürich/Switzerland.
+Trials with `Catalina.heic` on macOS Catalina (10.15.7). The light theme is activated, the timezone is Zürich/Switzerland, the location is 46.1908°N 6.1375°E.
 
 Tips: when changing the time, the wallpaper is not always updated, or the image choice is inconsistent. To force an update, the wallpaper should be reapplied in "_Desktop & Screen Saver_" or `killall Dock`.
 
@@ -27,6 +27,14 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 17:32:33: 0 → 7<br>
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
+
+When setting the time to 4:00:00, an interesting message appears in the console:
+
+If we add 3578.999207 seconds to 4:00:00.395562, we get 4:59:39.394769, the time at which it changes for the first time.
+`DynamickDestop` (in `Dock`) is responsible for changing the wallpaper, that explains why `killall Dock` is effective.
+
+With `otool -L /System/Library/PrivateFrameworks/DynamicDesktop.framework/DynamicDesktop`, we can see it uses the GeoService:
+
 
 We calculate the azimuth and elevation values for Zürich (the timezone set):
 | Time     | Azimuth | Elevation |
