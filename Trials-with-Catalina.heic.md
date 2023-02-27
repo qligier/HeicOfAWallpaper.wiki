@@ -28,7 +28,7 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 19:23:05: 7 → 1<br>
 23:59:59: Image 1<br>
 
-When setting the time to 4:00:00, an interesting message appears in the console:
+When setting the time to 04:00:00, an interesting message appears in the console:
 ![Screenshot 2023-02-27 at 04 00 16 (Custom)](https://user-images.githubusercontent.com/3299399/221632579-26a26c1f-7389-4b94-9560-073d983c0d3b.png)
 
 If we add 3578.999207 seconds to 4:00:00.395562, we get 4:59:39.394769, the time at which it changes for the first time.
