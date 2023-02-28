@@ -1,4 +1,3 @@
-
 ## XMP
 
 ### Solar
@@ -51,3 +50,13 @@ This one is easy. The **i** value (in **ti** entries) is a decimal number betwee
 ### Appearance
 
 Simply take the image corresponding to the current theme (light or dark).
+
+## Useful resources
+
+They did much of the work:
+
+* [macOS Dynamic Desktop](https://nshipster.com/macos-dynamic-desktop/)
+* [Mojave-dynamic-wallpapers](https://gist.github.com/leptos-null/c88e8c3c0f9f6860c7500826031c8551)
+* [Dynamic Wallpapers in macOS Catalina](https://harshil.net/blog/dynamic-wallpapers-in-macos-catalina)
+* [Reverse-engineering the dynamic wallpaper file format in macOS Mojave](https://gist.github.com/ole/6b6b5ef20fbec12e9227075e20c6e6ef)
+* [Console application for creating dynamic wallpapers for macOS Mojave and newer](https://github.com/mczachurski/wallpapper)
