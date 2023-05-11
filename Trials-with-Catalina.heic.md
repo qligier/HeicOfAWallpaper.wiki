@@ -2,7 +2,7 @@ Trials with `Catalina.heic` on macOS Catalina (10.15.7). The light theme is acti
 
 Tips: when changing the time, the wallpaper is not always updated, or the image choice is inconsistent. To force an update, the wallpaper should be reapplied in "_Desktop & Screen Saver_" or `killall Dock`.
 
-| Image | Azimuth | Elevation |
+| Frame | Azimuth | Elevation |
 |-------|---------|-----------|
 | 0     | 270°    | 0°        |
 | 1     | 70°     | -25°      |
