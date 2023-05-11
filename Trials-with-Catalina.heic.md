@@ -17,16 +17,18 @@ Tips: when changing the time, the wallpaper is not always updated, or the image 
 
 ## 2023-02-27
 
-00:00:00: Image 1<br>
-04:59:39: 1 → 2<br>
-05:50:13: 2 → 3<br>
-06:30:59: 3 → 4<br>
-07:21:59: 4 → 5<br>
-17:00:47: 5 → 6<br>
-17:51:47: 6 → 0<br>
-18:32:33: 0 → 7<br>
-19:23:05: 7 → 1<br>
-23:59:59: Image 1<br>
+| Time     | Transition |
+|----------|---------|
+| 00:00:00 | Image 1 |
+| 04:59:39 | 1 → 2 |
+| 05:50:13 | 2 → 3 |
+| 06:30:59 | 3 → 4 |
+| 07:21:59 | 4 → 5 |
+| 17:00:47 | 5 → 6 |
+| 17:51:47 | 6 → 0 |
+| 18:32:33 | 0 → 7 |
+| 19:23:05 | 7 → 1 |
+| 23:59:59 | Image 1 |
 
 Note the duration between times, 3034 sec, 2446 sec, 3060 sec, 34728 sec, 3060 sec, 2446 sec, 3032 sec. Very timely.
 
@@ -62,6 +64,13 @@ The values are not equal, but close enough.
 Apple says the sunrise is at 07:18:49 (101° ESE) and the sunset at 18:18:15 (259° W) for that day at that location. The meridian is at 12:48 (180° S).
 
 That gives us:
+|    | Azimuth | Elevation |
+|-----------|---------|-----------|
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
 |           | Frame 1 | 04:59:39  | Frame 2 | 05:50:13  | Frame 3 |
 |-----------|---------|-----------|---------|-----------|---------|
 | Azimuth   | 70°     | 75.9726°  | 80°     | 85.6208°  | 90°     |
